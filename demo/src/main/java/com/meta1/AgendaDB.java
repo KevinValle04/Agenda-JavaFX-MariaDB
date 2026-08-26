@@ -5,9 +5,14 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class AgendaDB {
-    private static final String URL = "jdbc:mariadb://localhost:3306/agenda";
-    private static final String USER = "usuario1";
-    private static final String PASSWORD = "superpassword";
+    // Cambiamos mariadb por mysql y apuntamos a la nueva base de datos agendadb
+    private static final String URL = "jdbc:mysql://localhost:3306/agendadb";
+    
+    // El usuario por defecto en una instalación nueva de MySQL suele ser root
+    private static final String USER = "root"; 
+    
+    // ¡OJO! Sustituye esto por tu contraseña real de MySQL Workbench
+    private static final String PASSWORD = "kevinvalle11"; 
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
