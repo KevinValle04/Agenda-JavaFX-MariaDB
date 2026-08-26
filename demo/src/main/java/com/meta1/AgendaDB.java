@@ -8,10 +8,10 @@ public class AgendaDB {
     // Cambiamos mariadb por mysql y apuntamos a la nueva base de datos agendadb
     private static final String URL = "jdbc:mysql://localhost:3306/agendadb";
     
-    // El usuario por defecto en una instalación nueva de MySQL suele ser root
+    
     private static final String USER = "root"; 
     
-    // ¡OJO! Sustituye esto por tu contraseña real de MySQL Workbench
+    
     private static final String PASSWORD = "kevinvalle11"; 
 
     public static Connection getConnection() throws SQLException {
