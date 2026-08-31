@@ -11,17 +11,10 @@ public class Direccion {
         this.ciudad = ciudad;
     }
 
-    // Getters y Setters
     public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
-    
     public String getCalle() { return calle; }
-    public void setCalle(String calle) { this.calle = calle; }
-    
     public String getCiudad() { return ciudad; }
-    public void setCiudad(String ciudad) { this.ciudad = ciudad; }
-
-    // Este método nos ayudará a imprimir la dirección fácilmente en JavaFX
+    
     @Override
     public String toString() {
         return calle + ", " + ciudad;

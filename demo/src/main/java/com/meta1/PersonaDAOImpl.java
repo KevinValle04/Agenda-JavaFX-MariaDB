@@ -4,7 +4,7 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class PersonaDAO {
+public class PersonaDAOImpl implements IPersonaDAO  {
 
     // ALTA
     public boolean insertarPersona(Persona persona) {
